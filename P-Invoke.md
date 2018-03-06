@@ -1,0 +1,1 @@
+A P/Invoke API is exposed to wrap many of the SQLite functions.

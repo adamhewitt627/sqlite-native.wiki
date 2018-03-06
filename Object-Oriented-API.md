@@ -1,0 +1,1 @@
+Primarily to avoid forcing management of an `IntPtr`, and improve unit testing, there is an additional lightweight wrapper. 
